@@ -1,28 +1,28 @@
 class Deskit < Formula
   desc "Clean, analyze and monitor your computer from the terminal"
   homepage "https://github.com/deskitdev/deskit"
-  version "0.1.0-alpha.3"
+  version "0.1.0-alpha.4"
   license "GPL-3.0-or-later"
 
   on_macos do
     on_arm do
-      url "https://github.com/deskitdev/deskit/releases/download/v0.1.0-alpha.3/dkit-aarch64-apple-darwin.tar.gz"
-      sha256 "149b3215c13ef46c6cfce1fe392716d838a3fbae9e04ac6f840cf544e401264d"
+      url "https://github.com/deskitdev/deskit/releases/download/v0.1.0-alpha.4/dkit-aarch64-apple-darwin.tar.gz"
+      sha256 "292aed7f7a740f3a460de71130d4668fb58a434f6fc6a9e3c5f772b8cf20680a"
     end
     on_intel do
-      url "https://github.com/deskitdev/deskit/releases/download/v0.1.0-alpha.3/dkit-x86_64-apple-darwin.tar.gz"
-      sha256 "b282054fc65278f7e4c2cb705c7a0cc03da9c77c7f5b6abf4f3c5187a8944b1b"
+      url "https://github.com/deskitdev/deskit/releases/download/v0.1.0-alpha.4/dkit-x86_64-apple-darwin.tar.gz"
+      sha256 "c3c10b813bc45942915f087c97a4cefbc490ad7f26293d9b3f6baf0fa46fbc89"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/deskitdev/deskit/releases/download/v0.1.0-alpha.3/dkit-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "b1e2f35d3c7ee247c175ff85a1589cff2bb997dd78b2040f01a5d5bdaa7f3b54"
+      url "https://github.com/deskitdev/deskit/releases/download/v0.1.0-alpha.4/dkit-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "4ac683a6e0d663434b01b916ea1a1582a6f1c82859496706a9e56662e0f2ee45"
     end
     on_intel do
-      url "https://github.com/deskitdev/deskit/releases/download/v0.1.0-alpha.3/dkit-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "de47d05f726174723e506b6fb02729a1c2327897354b41da4395976e7c2c5da9"
+      url "https://github.com/deskitdev/deskit/releases/download/v0.1.0-alpha.4/dkit-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "7bed1f348e19e65c3d8f7b72232defc6b44babcd6a46747f4024663a4cb46b54"
     end
   end
 
